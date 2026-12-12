@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LCARS / Daily briefing</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="dashboard.js"></script>
+</head>
+<body>
+  <header>
+    <span>LCARS &nbsp; 01</span>
+    <h1>Daily briefing</h1>
+    <time id="clock"></time>
+  </header>
+  <nav aria-label="Jump to panel">
+    <a href="#hn">01 / HN</a>
+    <a href="#bbc">02 / BBC</a>
+    <a href="#weather">03 / WX</a>
+    <a href="#github">04 / GIT</a>
+  </nav>
+  <main>
+    <section id="hn">
+      <h2><a href="https://news.ycombinator.com/">Hacker News</a></h2>
+      <p role="status">Loading stories…</p>
+      <ol></ol>
+    </section>
+    <section id="bbc">
+      <h2><a href="https://www.bbc.com/news">BBC News</a></h2>
+      <p role="status">Loading headlines…</p>
+      <ol></ol>
+    </section>
+    <aside>
+      <section id="weather">
+        <h2>Weather</h2>
+        <div id="conditions" aria-live="polite"></div>
+        <p id="weather-status" role="status">Select a city for your local forecast.</p>
+        <form>
+          <input type="search" aria-label="City name" placeholder="Search for a city" minlength="2" required>
+          <button>Search</button>
+        </form>
+        <div id="results" aria-live="polite"></div>
+        <small>Weather by <a href="https://open-meteo.com/">Open-Meteo</a> · <a href="https://www.geonames.org/">GeoNames</a></small>
+      </section>
+      <section id="github">
+        <h2><a href="https://github.com/thebsdbox">GitHub</a></h2>
+        <strong>@thebsdbox</strong>
+        <p role="status">Loading public activity…</p>
+        <ol></ol>
+      </section>
+    </aside>
+  </main>
+  <footer>LCARS &nbsp; / &nbsp; Personal terminal</footer>
+</body>
+</html>
